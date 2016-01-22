@@ -16,7 +16,7 @@ lambdaの入れ子の環境を一番上まで辿ってもlambdaの引数の中�
 
 ### define
 
-``set-module n val`` 命令を追加する。n番目のモジュールレベル変数にvalを設定する。
+``assign-module n val`` 命令を追加する。n番目のモジュールレベル変数にvalを設定する。
 
 ## コンパイル
 
@@ -26,7 +26,7 @@ localsにもfreeにも存在しないシンボルはモジュール変数とみ�
 
 ### define
 
-``set-module n val`` 命令に変換する。
+``assign-module n val`` 命令に変換する。
 
 # internal define
 
