@@ -24,6 +24,8 @@ lambdaの入れ子の環境を一番上まで辿ってもlambdaの引数の中�
 
 localsにもfreeにも存在しないシンボルはモジュール変数とみなし、``refer-module``に変換する。``refer-module``のオペランドを作れるように、モジュール変数が見つかるたびにモジュールに変数を追加していく。値はunbound variableエラーを発生させるため``Unbound``を設定しておく。
 
+lambdaは自由変数をキャプチャするが、モジュール変数についてはキャプチャしないようにする。
+
 ### define
 
 ``assign-module n val`` 命令に変換する。
